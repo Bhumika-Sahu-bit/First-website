@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width>", initial-scale="1.0">
+    <title>code with bhumi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+    <style>
+        .contain{
+            display: block;
+            width: 1500px;
+        }
+        header{
+            /* margin-left: 110px; */
+            text-align: center;
+            font-size: 80px;
+            font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            /* background-color: rgb(102, 102, 175); */
+            background: linear-gradient(blue,rgb(207, 82, 103),orange);
+            color:#f800a1;
+            margin-top: 10px;
+            text-shadow: 5px 5px 10px white;
+            border:2px solid black; 
+        }
+        header:hover{
+            color:transparent;
+            -webkit-text-stroke: 4px orangered;
+        }
+        #container{
+            height: 900px;
+            width: 1500px;
+            border:2px solid transparent;
+            background: linear-gradient(90deg,rgb(249, 105, 2) ,rgba(255, 255, 255, 0.908));
+        }
+        #mid{
+            height: 575px;
+            width: 900px;
+            border:5px solid black;
+            margin-top: 100px;
+            margin-left: 250px;
+            position:absolute;
+            display: inline;
+            background: url(backpic.jpg); 
+        }
+        #web{
+            font-size: 100px;
+            font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            letter-spacing:5px;
+            word-spacing: 5px;
+            margin-top: 40px;
+            margin-left: 100px;
+            height: 300px;
+            width: 700px;
+            border:2px solid transparent;
+           text-align: center; 
+            background:linear-gradient(90deg,#E2B0ff,#9f44D3);
+            color:white; 
+            text-shadow: 5px 5px  #ff0000;    
+        }
+        #web:hover{  
+            background: linear-gradient(90deg, #ff0000,#ffff00,#ff00f3);
+            /* -webkit-text-fill-color: transparent;
+            -webkit-background-clip : text;*/  
+        }
+        .end{
+            display:inline-block;
+            height: 100px;
+            width: 200px;
+            border:2px solid black;
+            margin-right: 60px;
+            margin-left: 30px;
+            margin-top: 40px;
+            text-align: center;
+            padding-top: 40px;    
+        }
+        #front{
+            font-size: 30px;
+            background-color: orangered;
+            transition: 2s;     
+        }
+        #front:hover{
+            transform: rotatex(180deg);
+            color: transparent;  
+            -webkit-text-stroke: 2px rgb(18, 15, 229);
+        }
+        #back{
+            font-size: 30px;
+            background-color: blue;
+            transition: 2s;
+        }
+        #back:hover{
+            transform: rotatex(180deg);
+            color: transparent;
+            -webkit-text-stroke: 2px rgb(18, 15, 229);
+        }
+        #data{
+            font-size: 30px;
+            background-color: goldenrod;
+            transition: 2s;
+        }
+        #data:hover{
+            transform: rotatex(180deg);
+            color:transparent; 
+            -webkit-text-stroke: 2px rgb(18, 15, 229);
+        }
+       
+        #navbar{
+            display: inline-block;
+            position: sticky;
+            border:2px solid black;
+            height:100%;
+            width: 100px;
+            background:linear-gradient(90deg,#E2B0ff,#9f44D3);
+            /* text-decoration: dashed underline;   */
+        }
+        .nav{
+            /* width:20px;*/
+            color:white;
+            text-overflow: clip;
+            overflow: hidden;
+            white-space: nowrap;
+            border:1px solid transparent;
+            text-align: center;
+            margin-bottom: 30px;
+            margin-top: 50px;
+            font-size: 30px;
+        }
+        /* .nav:hover{
+            background-color: rgb(7, 7, 145);    
+            color: black;
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            padding: 25px;
+            
+        } */
+        div>button{ 
+            background-color: green;
+            height: 50px;
+            width: 60px;
+            border-radius: 20px;
+            border:2px solid black;
+            border:none;
+            outline:none;
+            transition: 0.5s;
+        }
+        button:hover{
+            box-shadow: 0 0 5px green,
+            0 0 5px green,
+            0 0 5px green,
+            0 0 5px green;
+        }
+        #container2{
+            height: 550px;
+            width: 1500px;
+            border: 2px solid transparent;
+            background: linear-gradient(90deg,rgb(249, 105, 2) ,rgba(255, 255, 255, 0.908));
+            /* background: url(backpic.jpg);*/
+        }
+        h1{
+            height: 50px;
+            width :300px;
+            color:white;
+            
+            font-size: 75px; 
+            text-align: center;
+            margin-left: 250px;
+        }
+        #fe{ 
+            height: 500px;
+            width: 900px;
+            border:2px solid transparent;
+            color:black;
+            margin-left: 350px;
+            background: url(https://img.freepik.com/premium-photo/futuristic-glowing-red-light-blue-gray-metallic-d-squares-background_208978-8965.jpg); 
+            position: absolute;   
+        } 
+        .box{
+            height: 150px;
+            width: 250px;
+            border:2px solid black;
+            margin-top: 100px;
+            display:inline-block;
+            margin-right: 30px;
+            margin-left: 10px;
+            font-size: 55px;
+            background-color:#ff00f3;
+            padding-top: 40px;
+            text-align: center;
+            transition:3s ;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+        .box:hover{
+            color: red;
+            transform: rotate(360deg);
+            -webkit-text-stroke:white;
+        }
+        #container3{
+            height: 550px;
+            width: 1500px;
+            border: 2px solid transparent;
+            background: linear-gradient(90deg,rgb(249, 105, 2) ,rgba(255, 255, 255, 0.908));
+        }
+        h1{
+            height: 50px;
+            width :300px;
+            color:white;  
+            font-size: 80px; 
+            text-align: center;
+            margin-left: 250px;
+        }
+        #be{
+            height: 500px;
+            width: 900px;
+            border:2px solid transparent;
+            color:black;
+            margin-left: 350px;
+            background: url(https://img.freepik.com/premium-photo/futuristic-glowing-red-light-blue-gray-metallic-d-squares-background_208978-8965.jpg); 
+            position: absolute;
+        }
+        #node{
+        text-align: center;
+        color:white;
+        font-size: 50px;
+        margin-top: 50px;
+        }
+        #container4{
+        height: 550px;
+            width: 1500px;
+            border: 2px solid transparent;
+            background: linear-gradient(90deg,rgb(249, 105, 2) ,rgba(255, 255, 255, 0.908));
+        }
+        #db{
+        height: 500px;
+            width: 900px;
+            border:2px solid transparent;
+            color:black;
+            margin-left: 350px;
+            background: url(https://img.freepik.com/premium-photo/futuristic-glowing-red-light-blue-gray-metallic-d-squares-background_208978-8965.jpg); 
+            position: absolute;
+        }
+        #database{
+        text-align: center;
+        color:white;
+        font-size: 50px;
+        margin-top: 50px;
+        }
+        #container5{
+        height: 100px;
+        width: 1500px;
+        border:2px solid black;
+        margin-top: 550px;
+        background-color: black;
+        color: white;
+        text-align: center;    
+        }
+        #footer{
+        display: inline;
+        position:absolute;
+        margin-top: 10px; 
+        }
+    </style>
+
+    
+<div class="contain">
+    <div class="w" id="container">
+        <!--<video src="pexels_videos_2646392 (1080p).mp4">-->
+            <header>CODE WITH BHUMI</header>
+    <div class="b" id="navbar">
+        <div  class="nav" id="1"><i class="fas fa-home" ></i></div>
+        <div class="nav"id="2"><i class="fa-sharp fa-solid fa-user"></i></div>
+        <div class="nav" id="3"><i class="fa-sharp fa-solid fa-phone"></i> </div>
+        <div class="nav" id="4"><i class="fa-solid fa-question"></i></div>
+        <div class="nav" id="but"><button>Register</button> </div> 
+        <div class="nav" id="ton"><button>Login</button></div> 
+    </div>
+    <div class="d" id="mid"> <div class="e" id="web" >
+        WEB DEVELOPMENT</div>
+    <div class="end" id="front">Frontend </div>
+    <div class="end" id="data">Database</div>
+    <div class="end" id="back">Backend </div>
+</div>
+    </div>
+    
+    <div id="container2">
+    <div class="1" id="fe">
+        <h1>FRONTEND</h1>
+        <div class="box" id="html">html</div>
+        <div class="box" id="css">CSS</div>
+        <div class="box" id="java">Javascript</div>
+    </div>
+    </div>
+    
+    <div id="container3">
+    <div class="2" id="be">
+        <h1>BACKEND</h1>
+        <div class="box1" id="node">Complete Express & Node.js. <br>
+        Discover APIs,templating ,deployent</div>
+        
+    </div>
+    </div>
+    <div id="container4">
+    <div class="2" id="db">
+        <h1>DATABASE</h1>
+        <div class="box2" id="database">Learn how to build a stable,reliable database-<br>
+        be it relational(SQL)or non-relational<br>
+    (MongoDB) </div>
+</div>
+<div id="container5"> 
+<div id="footer">
+    <div id="code">CODE WITH BHUMI</div>
+    <div id="help">HELP</div>
+    <div id="ad">AD-FREE</div>
+    <div id="fb"><label for="feedback"></label>
+    <input type="textarea" id="feedback" placeholder="feedback"></div> 
+    </div>
+</div> </div>
+
+</body>
+</html>
